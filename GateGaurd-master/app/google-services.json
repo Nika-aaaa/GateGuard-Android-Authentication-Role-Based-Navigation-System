@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "215543424187",
+    "project_id": "gategaurd-6daaa",
+    "storage_bucket": "gategaurd-6daaa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:215543424187:android:623d3855c5eda040cfb59e",
+        "android_client_info": {
+          "package_name": "com.example.gategaurd"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAytwC92MwIEU_7y5D59iuepaUU1sRSrns"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

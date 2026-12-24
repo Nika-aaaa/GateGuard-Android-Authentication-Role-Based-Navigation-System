@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">GateGaurd</string>
+    <string name="login">Login</string>
+    <string name="enter_email_addresss">Enter Email Addresss</string>
+</resources>
